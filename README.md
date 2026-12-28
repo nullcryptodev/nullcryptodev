@@ -10,7 +10,7 @@
 |---|---|---|
 | Clarity | "Authority rotates, the chain doesn't." - Proof of Rotating Authority (PoRA), immediate finality, sparse Merkle state with historical proofs, AMM, limit orders, two-key validators, epoch rewards. Ed25519, Blake2b, MDBX, JSON-RPC 2.0. <br/> **It's not a fork of anything** and has been built from the ground up. | [Repo](https://github.com/nullcryptodev/Clarity) |
 | Conceal Network | Conceal Network is a peer-to-peer privacy-preserving network made for Private DeFi and Encrypted Communications. | [Repo](https://github.com/ConcealNetwork/conceal-core) [Website](https://conceal.netork) |
-| Conceal Upgrade | A complete overhaul of the legacy core, with a sidechain as feature | [Pull Request](https://github.com/nullcryptodev/conceal-core/pull/1) |
+| Conceal Upgrade | A complete overhaul of the legacy core, with a sidechain as feature | [Pull Request](https://github.com/nullcryptodev/conceal-core-upgrade-concept/pull/1) |
 | Conceal cpp20 Rewrite | A ground-up rewrite of the Conceal core Blockchain code | [Repo](https://github.com/nullcryptodev/conceal-core-cpp20) |
 | Monero RPC Upgrade | Refactor RPC error handling | [Pull Request](https://github.com/monero-project/monero/pull/10442) |
 | Conceal Rust Rewrite | An attempt to rewrite Conceal to Rust from cpp | [Repo](https://github.com/nullcryptodev/conceal-core-rust) |
